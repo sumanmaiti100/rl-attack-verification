@@ -46,7 +46,7 @@ This repository contains the complete reproducible artifact accompanying our pap
 │   └── config.py                  # All hyperparameters (Table 4)
 │
 ├── algorithms/                    # RL AGENT IMPLEMENTATIONS
-│   ├── safe_rl_cvg.py             # ★ PROPOSED: Learner-Verifier DRL agent (Algorithm 1)
+│   ├── safe_rl_cvg.py             # ★ PROPOSED: Learner-Verifier DRL defender (Algorithm 1)
 │   ├── ppo_lagrangian.py          #   Baseline: PPO-Lagrangian
 │   ├── cpo.py                     #   Baseline: Constrained Policy Optimization [1]
 │   ├── rcpo.py                    #   Baseline: Reward-Constrained Policy Optimization [38]
@@ -182,13 +182,13 @@ python main.py
 python main.py --quick
 
 # Single algorithm + single bus system
-python main.py --algo SafeRL-CVG --bus 14
+python main.py --algo SafeRL-CVG --bus 14   # proposed method
 
 # Per-attack training: 8 attacks × 6 algos × 5 buses
 python main_attacks.py
 
 # Train against a single attack type
-python main_attacks.py --attack FDIA --bus 39
+python main_attacks.py --attack FDIA --algo SafeRL-CVG --bus 39
 ```
 
 ### Generate Plots from Saved Results
@@ -238,8 +238,9 @@ python main_attacks.py --plot-only # Per-attack plots
 import torch
 from algorithms.networks import PolicyNetwork
 
-# Load trained checkpoint for IEEE-14
-ckpt = torch.load("results/SafeRL-CVG_IEEE14/model.pt", map_location="cpu")
+# Load trained proposed method checkpoint for IEEE-14
+ckpt = torch.load("results/SafeRL-CVG_IEEE14/model.pt",  # proposed method
+                  map_location="cpu")
 policy = PolicyNetwork(obs_dim=34, n_actions=21)
 policy.load_state_dict(ckpt["policy"])
 policy.eval()
