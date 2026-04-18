@@ -1,0 +1,384 @@
+======================================================================
+ Mitigating Cyber-Physical Attacks in Smart Grids
+ A Learner Verifier Architecture
+======================================================================
+ Proposed : SafeRL-CVG
+ Baselines: PPO-Lagrangian, CPO, RCPO, TRPO-Lagrangian, FOCOPS
+ IEEE Bus : [14, 39, 57, 118, 300]
+ Results  : C:\TRAINING ESO\RL ATTACK+VERIFICATION\rl_attack_verification\results
+======================================================================
+
+  Total runs: 30 (6 algos x 5 bus systems)
+
+######################################################################
+ SKIP: SafeRL-CVG_IEEE14 (results already exist)
+######################################################################
+
+######################################################################
+ SKIP: SafeRL-CVG_IEEE39 (results already exist)
+######################################################################
+
+######################################################################
+ SKIP: SafeRL-CVG_IEEE57 (results already exist)
+######################################################################
+
+######################################################################
+ SKIP: SafeRL-CVG_IEEE118 (results already exist)
+######################################################################
+
+######################################################################
+ SKIP: SafeRL-CVG_IEEE300 (results already exist)
+######################################################################
+
+######################################################################
+ SKIP: PPO-Lagrangian_IEEE14 (results already exist)
+######################################################################
+
+######################################################################
+ SKIP: PPO-Lagrangian_IEEE39 (results already exist)
+######################################################################
+
+######################################################################
+ SKIP: PPO-Lagrangian_IEEE57 (results already exist)
+######################################################################
+
+######################################################################
+ SKIP: PPO-Lagrangian_IEEE118 (results already exist)
+######################################################################
+
+######################################################################
+ SKIP: PPO-Lagrangian_IEEE300 (results already exist)
+######################################################################
+
+######################################################################
+ SKIP: CPO_IEEE14 (results already exist)
+######################################################################
+
+######################################################################
+ SKIP: CPO_IEEE39 (results already exist)
+######################################################################
+
+######################################################################
+ SKIP: CPO_IEEE57 (results already exist)
+######################################################################
+
+######################################################################
+ SKIP: CPO_IEEE118 (results already exist)
+######################################################################
+
+######################################################################
+ SKIP: CPO_IEEE300 (results already exist)
+######################################################################
+
+######################################################################
+ SKIP: RCPO_IEEE14 (results already exist)
+######################################################################
+
+######################################################################
+ SKIP: RCPO_IEEE39 (results already exist)
+######################################################################
+
+######################################################################
+ SKIP: RCPO_IEEE57 (results already exist)
+######################################################################
+
+######################################################################
+ RUN: RCPO_IEEE118
+######################################################################
+
+============================================================
+ Training RCPO on IEEE-118
+============================================================
+  Episode   10/100 | R= -89.23 | C=109.27 | V=84.6% | T=161s
+  Episode   20/100 | R= -57.06 | C=61.34 | V=64.4% | T=342s
+  Episode   30/100 | R= -29.19 | C=31.57 | V=47.7% | T=544s
+  Episode   40/100 | R= -17.69 | C= 5.04 | V=17.2% | T=753s
+  Episode   50/100 | R= -19.11 | C= 8.51 | V=20.2% | T=967s
+  Episode   60/100 | R= -24.17 | C=12.37 | V=11.1% | T=1179s
+  Episode   70/100 | R= -13.56 | C= 0.09 | V=0.2% | T=1397s
+  Episode   80/100 | R= -15.64 | C= 4.17 | V=9.7% | T=1611s
+  Episode   90/100 | R= -17.18 | C= 3.78 | V=4.5% | T=1826s
+  Episode  100/100 | R= -13.65 | C= 0.69 | V=2.7% | T=2038s
+
+  Training complete in 2037.7s
+
+  Evaluating RCPO on IEEE-118 (20 episodes)...
+  Eval: R=-27.14 +/- 10.20 | C=13.98 | V=11.4%
+  Results saved to C:\TRAINING ESO\RL ATTACK+VERIFICATION\rl_attack_verification\results\RCPO_IEEE118\results.json
+
+  Total elapsed: 40.8min | ETA: 23.6min (11 runs left)
+
+######################################################################
+ RUN: RCPO_IEEE300
+######################################################################
+
+============================================================
+ Training RCPO on IEEE-300
+============================================================
+  Episode   10/100 | R= -32.50 | C= 8.60 | V=100.0% | T=12s
+  Episode   20/100 | R= -28.81 | C= 5.79 | V=100.0% | T=22s
+  Episode   30/100 | R= -32.70 | C= 5.69 | V=100.0% | T=32s
+  Episode   40/100 | R= -28.64 | C= 6.66 | V=100.0% | T=42s
+  Episode   50/100 | R= -25.89 | C= 6.16 | V=100.0% | T=53s
+  Episode   60/100 | R= -30.38 | C= 5.86 | V=100.0% | T=62s
+  Episode   70/100 | R= -30.32 | C= 5.98 | V=100.0% | T=72s
+  Episode   80/100 | R= -28.62 | C= 5.30 | V=100.0% | T=82s
+  Episode   90/100 | R= -33.79 | C= 5.79 | V=100.0% | T=91s
+  Episode  100/100 | R= -30.20 | C= 5.45 | V=100.0% | T=100s
+
+  Training complete in 100.4s
+
+  Evaluating RCPO on IEEE-300 (20 episodes)...
+  Eval: R=-23.06 +/- 1.20 | C=4.80 | V=100.0%
+  Results saved to C:\TRAINING ESO\RL ATTACK+VERIFICATION\rl_attack_verification\results\RCPO_IEEE300\results.json
+
+  Total elapsed: 42.8min | ETA: 21.4min (10 runs left)
+
+######################################################################
+ RUN: TRPO-Lagrangian_IEEE14
+######################################################################
+
+============================================================
+ Training TRPO-Lagrangian on IEEE-14
+============================================================
+  ERROR in TRPO-Lagrangian_IEEE14: Trying to backward through the graph a second time (or directly access saved tensors after they have already been freed). Saved intermediate values of the graph are freed when you call .backward() or autograd.grad(). Specify retain_graph=True if you need to backward through the graph a second time or if you need to access saved tensors after calling backward.
+
+  Total elapsed: 43.0min | ETA: 18.4min (9 runs left)
+
+######################################################################
+ RUN: TRPO-Lagrangian_IEEE39
+######################################################################
+
+============================================================
+ Training TRPO-Lagrangian on IEEE-39
+============================================================
+  ERROR in TRPO-Lagrangian_IEEE39: Trying to backward through the graph a second time (or directly access saved tensors after they have already been freed). Saved intermediate values of the graph are freed when you call .backward() or autograd.grad(). Specify retain_graph=True if you need to backward through the graph a second time or if you need to access saved tensors after calling backward.
+
+  Total elapsed: 43.0min | ETA: 15.7min (8 runs left)
+
+######################################################################
+ RUN: TRPO-Lagrangian_IEEE57
+######################################################################
+
+============================================================
+ Training TRPO-Lagrangian on IEEE-57
+============================================================
+  ERROR in TRPO-Lagrangian_IEEE57: Trying to backward through the graph a second time (or directly access saved tensors after they have already been freed). Saved intermediate values of the graph are freed when you call .backward() or autograd.grad(). Specify retain_graph=True if you need to backward through the graph a second time or if you need to access saved tensors after calling backward.
+
+  Total elapsed: 43.3min | ETA: 13.2min (7 runs left)
+
+######################################################################
+ RUN: TRPO-Lagrangian_IEEE118
+######################################################################
+
+============================================================
+ Training TRPO-Lagrangian on IEEE-118
+============================================================
+  ERROR in TRPO-Lagrangian_IEEE118: Trying to backward through the graph a second time (or directly access saved tensors after they have already been freed). Saved intermediate values of the graph are freed when you call .backward() or autograd.grad(). Specify retain_graph=True if you need to backward through the graph a second time or if you need to access saved tensors after calling backward.
+
+  Total elapsed: 43.4min | ETA: 10.8min (6 runs left)
+
+######################################################################
+ RUN: TRPO-Lagrangian_IEEE300
+######################################################################
+
+============================================================
+ Training TRPO-Lagrangian on IEEE-300
+============================================================
+  ERROR in TRPO-Lagrangian_IEEE300: Trying to backward through the graph a second time (or directly access saved tensors after they have already been freed). Saved intermediate values of the graph are freed when you call .backward() or autograd.grad(). Specify retain_graph=True if you need to backward through the graph a second time or if you need to access saved tensors after calling backward.
+
+  Total elapsed: 43.4min | ETA: 8.7min (5 runs left)
+
+######################################################################
+ RUN: FOCOPS_IEEE14
+######################################################################
+
+============================================================
+ Training FOCOPS on IEEE-14
+============================================================
+  Episode   10/100 | R= -15.38 | C=135.52 | V=100.0% | T=124s
+  Episode   20/100 | R= -20.48 | C=147.46 | V=100.0% | T=247s
+  Episode   30/100 | R= -25.14 | C=132.54 | V=100.0% | T=372s
+  Episode   40/100 | R= -13.86 | C=150.22 | V=100.0% | T=495s
+  Episode   50/100 | R= -15.92 | C=125.16 | V=100.0% | T=620s
+  Episode   60/100 | R= -17.42 | C=139.64 | V=100.0% | T=744s
+  Episode   70/100 | R= -14.03 | C=143.36 | V=100.0% | T=868s
+  Episode   80/100 | R= -20.93 | C=136.17 | V=100.0% | T=992s
+  Episode   90/100 | R= -15.50 | C=143.48 | V=100.0% | T=1116s
+  Episode  100/100 | R= -18.58 | C=126.81 | V=100.0% | T=1240s
+
+  Training complete in 1240.0s
+
+  Evaluating FOCOPS on IEEE-14 (20 episodes)...
+  Eval: R=-17.68 +/- 10.96 | C=136.77 | V=100.0%
+  Results saved to C:\TRAINING ESO\RL ATTACK+VERIFICATION\rl_attack_verification\results\FOCOPS_IEEE14\results.json
+
+  Total elapsed: 68.2min | ETA: 10.5min (4 runs left)
+
+######################################################################
+ RUN: FOCOPS_IEEE39
+######################################################################
+
+============================================================
+ Training FOCOPS on IEEE-39
+============================================================
+  Episode   10/100 | R= -26.88 | C= 7.32 | V=100.0% | T=9s
+  Episode   20/100 | R= -31.83 | C= 6.74 | V=100.0% | T=17s
+  Episode   30/100 | R= -28.32 | C= 7.22 | V=100.0% | T=26s
+  Episode   40/100 | R= -22.65 | C= 6.86 | V=100.0% | T=36s
+  Episode   50/100 | R= -30.23 | C= 6.56 | V=100.0% | T=44s
+  Episode   60/100 | R= -26.09 | C= 7.00 | V=100.0% | T=53s
+  Episode   70/100 | R= -33.42 | C= 6.89 | V=100.0% | T=61s
+  Episode   80/100 | R= -26.55 | C= 6.85 | V=100.0% | T=71s
+  Episode   90/100 | R= -27.51 | C= 7.45 | V=100.0% | T=80s
+  Episode  100/100 | R= -28.93 | C= 6.43 | V=100.0% | T=88s
+
+  Training complete in 88.5s
+
+  Evaluating FOCOPS on IEEE-39 (20 episodes)...
+  Eval: R=-38.48 +/- 1.27 | C=7.39 | V=100.0%
+  Results saved to C:\TRAINING ESO\RL ATTACK+VERIFICATION\rl_attack_verification\results\FOCOPS_IEEE39\results.json
+
+  Total elapsed: 69.9min | ETA: 7.8min (3 runs left)
+
+######################################################################
+ RUN: FOCOPS_IEEE57
+######################################################################
+
+============================================================
+ Training FOCOPS on IEEE-57
+============================================================
+  Episode   10/100 | R=-179.69 | C=873.70 | V=100.0% | T=160s
+  Episode   20/100 | R=-160.00 | C=851.33 | V=100.0% | T=317s
+  Episode   30/100 | R=-130.20 | C=836.26 | V=100.0% | T=474s
+  Episode   40/100 | R=-111.35 | C=828.56 | V=100.0% | T=631s
+  Episode   50/100 | R=-133.97 | C=837.31 | V=100.0% | T=789s
+  Episode   60/100 | R=-150.20 | C=855.76 | V=100.0% | T=947s
+  Episode   70/100 | R=-140.72 | C=841.08 | V=100.0% | T=1107s
+  Episode   80/100 | R=-117.98 | C=827.02 | V=100.0% | T=1263s
+  Episode   90/100 | R=-181.54 | C=874.77 | V=100.0% | T=1423s
+  Episode  100/100 | R=-147.38 | C=848.84 | V=100.0% | T=1578s
+
+  Training complete in 1578.5s
+
+  Evaluating FOCOPS on IEEE-57 (20 episodes)...
+  Eval: R=-409.20 +/- 3.31 | C=1020.73 | V=100.0%
+  Results saved to C:\TRAINING ESO\RL ATTACK+VERIFICATION\rl_attack_verification\results\FOCOPS_IEEE57\results.json
+
+  Total elapsed: 102.2min | ETA: 7.3min (2 runs left)
+
+######################################################################
+ RUN: FOCOPS_IEEE118
+######################################################################
+
+============================================================
+ Training FOCOPS on IEEE-118
+============================================================
+  Episode   10/100 | R= -73.32 | C=70.73 | V=90.4% | T=92s
+  Episode   20/100 | R= -89.37 | C=105.31 | V=85.0% | T=241s
+  Episode   30/100 | R= -79.08 | C=80.06 | V=89.0% | T=339s
+  Episode   40/100 | R=-101.62 | C=112.50 | V=90.9% | T=473s
+  Episode   50/100 | R= -98.77 | C=111.79 | V=91.7% | T=607s
+  Episode   60/100 | R= -85.79 | C=94.24 | V=81.6% | T=725s
+  Episode   70/100 | R= -88.40 | C=90.34 | V=85.4% | T=837s
+  Episode   80/100 | R=-123.20 | C=147.73 | V=94.9% | T=1009s
+  Episode   90/100 | R= -92.56 | C=99.13 | V=86.2% | T=1124s
+  Episode  100/100 | R=-140.96 | C=153.17 | V=97.3% | T=1274s
+
+  Training complete in 1273.8s
+
+  Evaluating FOCOPS on IEEE-118 (20 episodes)...
+  Eval: R=-22.27 +/- 9.81 | C=9.60 | V=8.5%
+  Results saved to C:\TRAINING ESO\RL ATTACK+VERIFICATION\rl_attack_verification\results\FOCOPS_IEEE118\results.json
+
+  Total elapsed: 130.1min | ETA: 4.5min (1 runs left)
+
+######################################################################
+ RUN: FOCOPS_IEEE300
+######################################################################
+
+============================================================
+ Training FOCOPS on IEEE-300
+============================================================
+  Episode   10/100 | R= -32.50 | C= 8.60 | V=100.0% | T=10s
+  Episode   20/100 | R= -28.38 | C= 6.21 | V=100.0% | T=20s
+  Episode   30/100 | R= -33.99 | C=11.18 | V=100.0% | T=32s
+  Episode   40/100 | R= -31.30 | C= 9.02 | V=100.0% | T=42s
+  Episode   50/100 | R= -34.78 | C= 9.19 | V=100.0% | T=53s
+  Episode   60/100 | R= -33.53 | C= 7.94 | V=100.0% | T=63s
+  Episode   70/100 | R= -32.40 | C= 7.24 | V=100.0% | T=73s
+  Episode   80/100 | R= -32.08 | C= 6.61 | V=100.0% | T=83s
+  Episode   90/100 | R= -32.26 | C= 7.51 | V=100.0% | T=93s
+  Episode  100/100 | R= -27.89 | C= 7.43 | V=100.0% | T=103s
+
+  Training complete in 103.1s
+
+  Evaluating FOCOPS on IEEE-300 (20 episodes)...
+  Eval: R=-43.50 +/- 2.63 | C=43.69 | V=100.0%
+  Results saved to C:\TRAINING ESO\RL ATTACK+VERIFICATION\rl_attack_verification\results\FOCOPS_IEEE300\results.json
+
+  Total elapsed: 132.6min | ETA: 0.0min (0 runs left)
+
+======================================================================
+ ALL EXPERIMENTS COMPLETE -- 132.6 minutes total
+ Results saved to C:\TRAINING ESO\RL ATTACK+VERIFICATION\rl_attack_verification\results\all_results.json
+======================================================================
+
+======================================================================
+ COMPARISON TABLE (Table 6)
+======================================================================
+| Algorithm | Bus | Avg Reward | +/- Std | Avg Cost | Violation % | Mean df | Mean dV |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| SafeRL-CVG | IEEE-14 | -9.82 | 5.22 | 140.05 | 100.0% | 0.2030 | 0.0905 |
+| SafeRL-CVG | IEEE-39 | -11.79 | 2.27 | 50.60 | 100.0% | 0.1680 | 0.0939 |
+| SafeRL-CVG | IEEE-57 | -414.36 | 2.36 | 1024.61 | 100.0% | 1.0944 | 0.3208 |
+| SafeRL-CVG | IEEE-118 | -9.15 | 3.08 | 0.20 | 0.5% | 0.2097 | 0.0571 |
+| SafeRL-CVG | IEEE-300 | -12.53 | 0.83 | 3.54 | 100.0% | 3.5380 | 0.0000 |
+| PPO-Lagrangian | IEEE-14 | -12.94 | 5.23 | 138.62 | 100.0% | 0.2374 | 0.0901 |
+| PPO-Lagrangian | IEEE-39 | -9.21 | 4.84 | 56.78 | 100.0% | 0.1317 | 0.0770 |
+| PPO-Lagrangian | IEEE-57 | -31.89 | 16.08 | 697.76 | 100.0% | 0.1048 | 0.1833 |
+| PPO-Lagrangian | IEEE-118 | -46.34 | 2.00 | 13.99 | 88.5% | 1.7482 | 0.1337 |
+| PPO-Lagrangian | IEEE-300 | -36.48 | 1.28 | 8.95 | 100.0% | 4.0571 | 0.0569 |
+| CPO | IEEE-14 | -17.75 | 2.19 | 103.51 | 100.0% | 0.2890 | 0.0900 |
+| CPO | IEEE-39 | -38.55 | 1.20 | 6.85 | 100.0% | 1.5889 | 0.0503 |
+| CPO | IEEE-57 | -32.64 | 16.91 | 711.28 | 100.0% | 0.0990 | 0.1844 |
+| CPO | IEEE-118 | -43.84 | 2.29 | 12.04 | 77.1% | 1.2708 | 0.1112 |
+| CPO | IEEE-300 | -31.60 | 1.11 | 7.82 | 100.0% | 4.3242 | 0.0933 |
+| RCPO | IEEE-14 | -28.05 | 0.20 | 63.43 | 100.0% | 0.3630 | 0.0900 |
+| RCPO | IEEE-39 | -9.35 | 6.42 | 71.56 | 100.0% | 0.1302 | 0.0834 |
+| RCPO | IEEE-57 | -33.56 | 18.88 | 711.73 | 100.0% | 0.1042 | 0.1822 |
+| RCPO | IEEE-118 | -27.14 | 10.20 | 13.98 | 11.4% | 0.3502 | 0.0588 |
+| RCPO | IEEE-300 | -23.06 | 1.20 | 4.80 | 100.0% | 4.8002 | 0.0000 |
+| FOCOPS | IEEE-14 | -17.68 | 10.96 | 136.77 | 100.0% | 0.2709 | 0.0900 |
+| FOCOPS | IEEE-39 | -38.48 | 1.27 | 7.39 | 100.0% | 1.5181 | 0.0637 |
+| FOCOPS | IEEE-57 | -409.20 | 3.31 | 1020.73 | 100.0% | 1.0805 | 0.3202 |
+| FOCOPS | IEEE-118 | -22.27 | 9.81 | 9.60 | 8.5% | 0.3165 | 0.0584 |
+| FOCOPS | IEEE-300 | -43.50 | 2.63 | 43.69 | 100.0% | 0.7718 | 0.1405 |
+
+============================================================
+ Generating Plots
+============================================================
+  Saved: C:\TRAINING ESO\RL ATTACK+VERIFICATION\rl_attack_verification\results\fig7_rewards_IEEE14.png
+  Saved: C:\TRAINING ESO\RL ATTACK+VERIFICATION\rl_attack_verification\results\fig8_freq_IEEE14.png
+  Saved: C:\TRAINING ESO\RL ATTACK+VERIFICATION\rl_attack_verification\results\fig9_voltage_IEEE14.png
+  Saved: C:\TRAINING ESO\RL ATTACK+VERIFICATION\rl_attack_verification\results\fig7_rewards_IEEE39.png
+  Saved: C:\TRAINING ESO\RL ATTACK+VERIFICATION\rl_attack_verification\results\fig8_freq_IEEE39.png
+  Saved: C:\TRAINING ESO\RL ATTACK+VERIFICATION\rl_attack_verification\results\fig9_voltage_IEEE39.png
+  Saved: C:\TRAINING ESO\RL ATTACK+VERIFICATION\rl_attack_verification\results\fig7_rewards_IEEE57.png
+  Saved: C:\TRAINING ESO\RL ATTACK+VERIFICATION\rl_attack_verification\results\fig8_freq_IEEE57.png
+  Saved: C:\TRAINING ESO\RL ATTACK+VERIFICATION\rl_attack_verification\results\fig9_voltage_IEEE57.png
+  Saved: C:\TRAINING ESO\RL ATTACK+VERIFICATION\rl_attack_verification\results\fig7_rewards_IEEE118.png
+  Saved: C:\TRAINING ESO\RL ATTACK+VERIFICATION\rl_attack_verification\results\fig8_freq_IEEE118.png
+  Saved: C:\TRAINING ESO\RL ATTACK+VERIFICATION\rl_attack_verification\results\fig9_voltage_IEEE118.png
+  Saved: C:\TRAINING ESO\RL ATTACK+VERIFICATION\rl_attack_verification\results\fig7_rewards_IEEE300.png
+  Saved: C:\TRAINING ESO\RL ATTACK+VERIFICATION\rl_attack_verification\results\fig8_freq_IEEE300.png
+  Saved: C:\TRAINING ESO\RL ATTACK+VERIFICATION\rl_attack_verification\results\fig9_voltage_IEEE300.png
+  Saved: C:\TRAINING ESO\RL ATTACK+VERIFICATION\rl_attack_verification\results\fig14_violations.png
+  Saved: C:\TRAINING ESO\RL ATTACK+VERIFICATION\rl_attack_verification\results\reward_comparison.png
+  Saved: C:\TRAINING ESO\RL ATTACK+VERIFICATION\rl_attack_verification\results\cost_comparison.png
+
+  All plots generated!
+
+======================================================================
+ ALL DONE!
+======================================================================

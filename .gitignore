@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PDF / personal files (do NOT commit)
+*.pdf
+
+# Large plot images (regenerated from code via --plot-only)
+# Keep only code, model checkpoints (.pt), JSON results, and logs
+*.png
+!assets/defender_agent_logo.png
+illustrative_plots/
+results/all_plots/
+results/per_attack/plots/
+
+# Logs that may contain local paths
+results/per_attack_log_stderr.txt
+results/per_attack_log_stdout.txt
+results/training_log_resume_err.txt
+
+# Portable git (do not commit)
+mingit/
+mingit.zip

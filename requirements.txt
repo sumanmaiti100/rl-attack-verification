@@ -1,0 +1,9 @@
+# RL Attack + Verification — Smart Grid Safe RL
+# Paper: "Mitigating Cyber-Physical Attacks in Smart Grids: A Learner Verifier Architecture"
+
+torch>=2.0.0
+numpy>=1.24.0
+gymnasium>=0.28.0
+pandapower>=2.13.0
+matplotlib>=3.7.0
+scipy>=1.10.0

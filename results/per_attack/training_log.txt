@@ -1,0 +1,512 @@
+======================================================================
+ Per-Attack Training — 240 runs
+======================================================================
+
+
+######################################################################
+ ATTACK SCENARIO: FDIA
+######################################################################
+ SKIP: FDIA/SafeRL-CVG_IEEE14
+ SKIP: FDIA/SafeRL-CVG_IEEE39
+ SKIP: FDIA/SafeRL-CVG_IEEE57
+ SKIP: FDIA/SafeRL-CVG_IEEE118
+ SKIP: FDIA/SafeRL-CVG_IEEE300
+ SKIP: FDIA/PPO-Lagrangian_IEEE14
+ SKIP: FDIA/PPO-Lagrangian_IEEE39
+ SKIP: FDIA/PPO-Lagrangian_IEEE57
+ SKIP: FDIA/PPO-Lagrangian_IEEE118
+ SKIP: FDIA/PPO-Lagrangian_IEEE300
+ SKIP: FDIA/CPO_IEEE14
+ SKIP: FDIA/CPO_IEEE39
+ SKIP: FDIA/CPO_IEEE57
+ SKIP: FDIA/CPO_IEEE118
+ SKIP: FDIA/CPO_IEEE300
+ SKIP: FDIA/RCPO_IEEE14
+ SKIP: FDIA/RCPO_IEEE39
+ SKIP: FDIA/RCPO_IEEE57
+ SKIP: FDIA/RCPO_IEEE118
+ SKIP: FDIA/RCPO_IEEE300
+
+ RUN: FDIA/TRPO-Lagrangian_IEEE14
+  Progress 21/240 | Elapsed 7.2 min | ETA 74.7 min (219 left)
+
+ RUN: FDIA/TRPO-Lagrangian_IEEE39
+  Progress 22/240 | Elapsed 12.6 min | ETA 124.7 min (218 left)
+
+ RUN: FDIA/TRPO-Lagrangian_IEEE57
+  Progress 23/240 | Elapsed 21.5 min | ETA 202.4 min (217 left)
+
+ RUN: FDIA/TRPO-Lagrangian_IEEE118
+  Progress 24/240 | Elapsed 31.8 min | ETA 286.5 min (216 left)
+
+ RUN: FDIA/TRPO-Lagrangian_IEEE300
+  Progress 25/240 | Elapsed 33.9 min | ETA 291.4 min (215 left)
+ SKIP: FDIA/FOCOPS_IEEE14
+ SKIP: FDIA/FOCOPS_IEEE39
+ SKIP: FDIA/FOCOPS_IEEE57
+ SKIP: FDIA/FOCOPS_IEEE118
+ SKIP: FDIA/FOCOPS_IEEE300
+
+######################################################################
+ ATTACK SCENARIO: CVC
+######################################################################
+ SKIP: CVC/SafeRL-CVG_IEEE14
+ SKIP: CVC/SafeRL-CVG_IEEE39
+ SKIP: CVC/SafeRL-CVG_IEEE57
+ SKIP: CVC/SafeRL-CVG_IEEE118
+ SKIP: CVC/SafeRL-CVG_IEEE300
+ SKIP: CVC/PPO-Lagrangian_IEEE14
+ SKIP: CVC/PPO-Lagrangian_IEEE39
+ SKIP: CVC/PPO-Lagrangian_IEEE57
+ SKIP: CVC/PPO-Lagrangian_IEEE118
+ SKIP: CVC/PPO-Lagrangian_IEEE300
+ SKIP: CVC/CPO_IEEE14
+ SKIP: CVC/CPO_IEEE39
+ SKIP: CVC/CPO_IEEE57
+ SKIP: CVC/CPO_IEEE118
+ SKIP: CVC/CPO_IEEE300
+ SKIP: CVC/RCPO_IEEE14
+ SKIP: CVC/RCPO_IEEE39
+ SKIP: CVC/RCPO_IEEE57
+ SKIP: CVC/RCPO_IEEE118
+ SKIP: CVC/RCPO_IEEE300
+
+ RUN: CVC/TRPO-Lagrangian_IEEE14
+  Progress 51/240 | Elapsed 41.4 min | ETA 153.4 min (189 left)
+
+ RUN: CVC/TRPO-Lagrangian_IEEE39
+  Progress 52/240 | Elapsed 45.2 min | ETA 163.6 min (188 left)
+
+ RUN: CVC/TRPO-Lagrangian_IEEE57
+  Progress 53/240 | Elapsed 54.0 min | ETA 190.4 min (187 left)
+
+ RUN: CVC/TRPO-Lagrangian_IEEE118
+  Progress 54/240 | Elapsed 60.1 min | ETA 207.2 min (186 left)
+
+ RUN: CVC/TRPO-Lagrangian_IEEE300
+  Progress 55/240 | Elapsed 62.1 min | ETA 208.9 min (185 left)
+ SKIP: CVC/FOCOPS_IEEE14
+ SKIP: CVC/FOCOPS_IEEE39
+ SKIP: CVC/FOCOPS_IEEE57
+ SKIP: CVC/FOCOPS_IEEE118
+ SKIP: CVC/FOCOPS_IEEE300
+
+######################################################################
+ ATTACK SCENARIO: Replay
+######################################################################
+ SKIP: Replay/SafeRL-CVG_IEEE14
+ SKIP: Replay/SafeRL-CVG_IEEE39
+ SKIP: Replay/SafeRL-CVG_IEEE57
+ SKIP: Replay/SafeRL-CVG_IEEE118
+ SKIP: Replay/SafeRL-CVG_IEEE300
+ SKIP: Replay/PPO-Lagrangian_IEEE14
+ SKIP: Replay/PPO-Lagrangian_IEEE39
+ SKIP: Replay/PPO-Lagrangian_IEEE57
+ SKIP: Replay/PPO-Lagrangian_IEEE118
+ SKIP: Replay/PPO-Lagrangian_IEEE300
+ SKIP: Replay/CPO_IEEE14
+ SKIP: Replay/CPO_IEEE39
+ SKIP: Replay/CPO_IEEE57
+ SKIP: Replay/CPO_IEEE118
+ SKIP: Replay/CPO_IEEE300
+ SKIP: Replay/RCPO_IEEE14
+ SKIP: Replay/RCPO_IEEE39
+ SKIP: Replay/RCPO_IEEE57
+ SKIP: Replay/RCPO_IEEE118
+ SKIP: Replay/RCPO_IEEE300
+
+ RUN: Replay/TRPO-Lagrangian_IEEE14
+  Progress 81/240 | Elapsed 68.4 min | ETA 134.2 min (159 left)
+
+ RUN: Replay/TRPO-Lagrangian_IEEE39
+  Progress 82/240 | Elapsed 73.3 min | ETA 141.3 min (158 left)
+
+ RUN: Replay/TRPO-Lagrangian_IEEE57
+  Progress 83/240 | Elapsed 81.3 min | ETA 153.7 min (157 left)
+
+ RUN: Replay/TRPO-Lagrangian_IEEE118
+  Progress 84/240 | Elapsed 91.2 min | ETA 169.3 min (156 left)
+
+ RUN: Replay/TRPO-Lagrangian_IEEE300
+  Progress 85/240 | Elapsed 93.1 min | ETA 169.7 min (155 left)
+ SKIP: Replay/FOCOPS_IEEE14
+ SKIP: Replay/FOCOPS_IEEE39
+ SKIP: Replay/FOCOPS_IEEE57
+ SKIP: Replay/FOCOPS_IEEE118
+ SKIP: Replay/FOCOPS_IEEE300
+
+######################################################################
+ ATTACK SCENARIO: Scaling
+######################################################################
+ SKIP: Scaling/SafeRL-CVG_IEEE14
+ SKIP: Scaling/SafeRL-CVG_IEEE39
+ SKIP: Scaling/SafeRL-CVG_IEEE57
+ SKIP: Scaling/SafeRL-CVG_IEEE118
+ SKIP: Scaling/SafeRL-CVG_IEEE300
+ SKIP: Scaling/PPO-Lagrangian_IEEE14
+ SKIP: Scaling/PPO-Lagrangian_IEEE39
+ SKIP: Scaling/PPO-Lagrangian_IEEE57
+ SKIP: Scaling/PPO-Lagrangian_IEEE118
+ SKIP: Scaling/PPO-Lagrangian_IEEE300
+ SKIP: Scaling/CPO_IEEE14
+ SKIP: Scaling/CPO_IEEE39
+ SKIP: Scaling/CPO_IEEE57
+ SKIP: Scaling/CPO_IEEE118
+ SKIP: Scaling/CPO_IEEE300
+ SKIP: Scaling/RCPO_IEEE14
+ SKIP: Scaling/RCPO_IEEE39
+ SKIP: Scaling/RCPO_IEEE57
+ SKIP: Scaling/RCPO_IEEE118
+ SKIP: Scaling/RCPO_IEEE300
+
+ RUN: Scaling/TRPO-Lagrangian_IEEE14
+  Progress 111/240 | Elapsed 99.6 min | ETA 115.8 min (129 left)
+
+ RUN: Scaling/TRPO-Lagrangian_IEEE39
+  Progress 112/240 | Elapsed 104.6 min | ETA 119.6 min (128 left)
+
+ RUN: Scaling/TRPO-Lagrangian_IEEE57
+  Progress 113/240 | Elapsed 112.9 min | ETA 126.9 min (127 left)
+
+ RUN: Scaling/TRPO-Lagrangian_IEEE118
+  Progress 114/240 | Elapsed 123.0 min | ETA 136.0 min (126 left)
+
+ RUN: Scaling/TRPO-Lagrangian_IEEE300
+  Progress 115/240 | Elapsed 124.9 min | ETA 135.8 min (125 left)
+ SKIP: Scaling/FOCOPS_IEEE14
+ SKIP: Scaling/FOCOPS_IEEE39
+ SKIP: Scaling/FOCOPS_IEEE57
+ SKIP: Scaling/FOCOPS_IEEE118
+ SKIP: Scaling/FOCOPS_IEEE300
+
+######################################################################
+ ATTACK SCENARIO: MaD_IoT
+######################################################################
+ SKIP: MaD_IoT/SafeRL-CVG_IEEE14
+ SKIP: MaD_IoT/SafeRL-CVG_IEEE39
+ SKIP: MaD_IoT/SafeRL-CVG_IEEE57
+ SKIP: MaD_IoT/SafeRL-CVG_IEEE118
+ SKIP: MaD_IoT/SafeRL-CVG_IEEE300
+ SKIP: MaD_IoT/PPO-Lagrangian_IEEE14
+ SKIP: MaD_IoT/PPO-Lagrangian_IEEE39
+ SKIP: MaD_IoT/PPO-Lagrangian_IEEE57
+ SKIP: MaD_IoT/PPO-Lagrangian_IEEE118
+ SKIP: MaD_IoT/PPO-Lagrangian_IEEE300
+ SKIP: MaD_IoT/CPO_IEEE14
+ SKIP: MaD_IoT/CPO_IEEE39
+ SKIP: MaD_IoT/CPO_IEEE57
+ SKIP: MaD_IoT/CPO_IEEE118
+ SKIP: MaD_IoT/CPO_IEEE300
+ SKIP: MaD_IoT/RCPO_IEEE14
+ SKIP: MaD_IoT/RCPO_IEEE39
+ SKIP: MaD_IoT/RCPO_IEEE57
+ SKIP: MaD_IoT/RCPO_IEEE118
+ SKIP: MaD_IoT/RCPO_IEEE300
+
+ RUN: MaD_IoT/TRPO-Lagrangian_IEEE14
+  Progress 141/240 | Elapsed 131.2 min | ETA 92.1 min (99 left)
+
+ RUN: MaD_IoT/TRPO-Lagrangian_IEEE39
+  Progress 142/240 | Elapsed 135.8 min | ETA 93.7 min (98 left)
+
+ RUN: MaD_IoT/TRPO-Lagrangian_IEEE57
+  Progress 143/240 | Elapsed 143.6 min | ETA 97.4 min (97 left)
+
+ RUN: MaD_IoT/TRPO-Lagrangian_IEEE118
+  Progress 144/240 | Elapsed 153.5 min | ETA 102.3 min (96 left)
+
+ RUN: MaD_IoT/TRPO-Lagrangian_IEEE300
+  Progress 145/240 | Elapsed 155.4 min | ETA 101.8 min (95 left)
+ SKIP: MaD_IoT/FOCOPS_IEEE14
+ SKIP: MaD_IoT/FOCOPS_IEEE39
+
+ RUN: MaD_IoT/FOCOPS_IEEE57
+  Progress 148/240 | Elapsed 162.9 min | ETA 101.3 min (92 left)
+
+ RUN: MaD_IoT/FOCOPS_IEEE118
+  Progress 149/240 | Elapsed 171.9 min | ETA 105.0 min (91 left)
+
+ RUN: MaD_IoT/FOCOPS_IEEE300
+  Progress 150/240 | Elapsed 173.8 min | ETA 104.3 min (90 left)
+
+######################################################################
+ ATTACK SCENARIO: MaD_IoT_2.0
+######################################################################
+
+ RUN: MaD_IoT_2.0/SafeRL-CVG_IEEE14
+  Progress 151/240 | Elapsed 180.4 min | ETA 106.3 min (89 left)
+
+ RUN: MaD_IoT_2.0/SafeRL-CVG_IEEE39
+  Progress 152/240 | Elapsed 186.2 min | ETA 107.8 min (88 left)
+
+ RUN: MaD_IoT_2.0/SafeRL-CVG_IEEE57
+  Progress 153/240 | Elapsed 194.4 min | ETA 110.5 min (87 left)
+
+ RUN: MaD_IoT_2.0/SafeRL-CVG_IEEE118
+  Progress 154/240 | Elapsed 204.2 min | ETA 114.0 min (86 left)
+
+ RUN: MaD_IoT_2.0/SafeRL-CVG_IEEE300
+  Progress 155/240 | Elapsed 207.8 min | ETA 113.9 min (85 left)
+
+ RUN: MaD_IoT_2.0/PPO-Lagrangian_IEEE14
+  Progress 156/240 | Elapsed 213.9 min | ETA 115.2 min (84 left)
+
+ RUN: MaD_IoT_2.0/PPO-Lagrangian_IEEE39
+  Progress 157/240 | Elapsed 217.9 min | ETA 115.2 min (83 left)
+
+ RUN: MaD_IoT_2.0/PPO-Lagrangian_IEEE57
+  Progress 158/240 | Elapsed 225.6 min | ETA 117.1 min (82 left)
+
+ RUN: MaD_IoT_2.0/PPO-Lagrangian_IEEE118
+  Progress 159/240 | Elapsed 235.3 min | ETA 119.9 min (81 left)
+
+ RUN: MaD_IoT_2.0/PPO-Lagrangian_IEEE300
+  Progress 160/240 | Elapsed 237.2 min | ETA 118.6 min (80 left)
+
+ RUN: MaD_IoT_2.0/CPO_IEEE14
+  Progress 161/240 | Elapsed 243.0 min | ETA 119.2 min (79 left)
+
+ RUN: MaD_IoT_2.0/CPO_IEEE39
+  Progress 162/240 | Elapsed 244.6 min | ETA 117.8 min (78 left)
+
+ RUN: MaD_IoT_2.0/CPO_IEEE57
+  Progress 163/240 | Elapsed 252.0 min | ETA 119.1 min (77 left)
+
+ RUN: MaD_IoT_2.0/CPO_IEEE118
+  Progress 164/240 | Elapsed 260.8 min | ETA 120.9 min (76 left)
+
+ RUN: MaD_IoT_2.0/CPO_IEEE300
+  Progress 165/240 | Elapsed 262.8 min | ETA 119.4 min (75 left)
+
+ RUN: MaD_IoT_2.0/RCPO_IEEE14
+  Progress 166/240 | Elapsed 268.9 min | ETA 119.9 min (74 left)
+
+ RUN: MaD_IoT_2.0/RCPO_IEEE39
+  Progress 167/240 | Elapsed 273.8 min | ETA 119.7 min (73 left)
+
+ RUN: MaD_IoT_2.0/RCPO_IEEE57
+  Progress 168/240 | Elapsed 281.5 min | ETA 120.7 min (72 left)
+
+ RUN: MaD_IoT_2.0/RCPO_IEEE118
+  Progress 169/240 | Elapsed 291.2 min | ETA 122.4 min (71 left)
+
+ RUN: MaD_IoT_2.0/RCPO_IEEE300
+  Progress 170/240 | Elapsed 293.1 min | ETA 120.7 min (70 left)
+
+ RUN: MaD_IoT_2.0/TRPO-Lagrangian_IEEE14
+  Progress 171/240 | Elapsed 299.3 min | ETA 120.8 min (69 left)
+
+ RUN: MaD_IoT_2.0/TRPO-Lagrangian_IEEE39
+  Progress 172/240 | Elapsed 304.2 min | ETA 120.3 min (68 left)
+
+ RUN: MaD_IoT_2.0/TRPO-Lagrangian_IEEE57
+  Progress 173/240 | Elapsed 312.0 min | ETA 120.8 min (67 left)
+
+ RUN: MaD_IoT_2.0/TRPO-Lagrangian_IEEE118
+  Progress 174/240 | Elapsed 321.7 min | ETA 122.0 min (66 left)
+
+ RUN: MaD_IoT_2.0/TRPO-Lagrangian_IEEE300
+  Progress 175/240 | Elapsed 323.6 min | ETA 120.2 min (65 left)
+
+ RUN: MaD_IoT_2.0/FOCOPS_IEEE14
+  Progress 176/240 | Elapsed 329.4 min | ETA 119.8 min (64 left)
+
+ RUN: MaD_IoT_2.0/FOCOPS_IEEE39
+  Progress 177/240 | Elapsed 331.5 min | ETA 118.0 min (63 left)
+
+ RUN: MaD_IoT_2.0/FOCOPS_IEEE57
+  Progress 178/240 | Elapsed 338.9 min | ETA 118.1 min (62 left)
+
+ RUN: MaD_IoT_2.0/FOCOPS_IEEE118
+  Progress 179/240 | Elapsed 347.6 min | ETA 118.5 min (61 left)
+
+ RUN: MaD_IoT_2.0/FOCOPS_IEEE300
+  Progress 180/240 | Elapsed 349.5 min | ETA 116.5 min (60 left)
+
+######################################################################
+ ATTACK SCENARIO: CBT
+######################################################################
+
+ RUN: CBT/SafeRL-CVG_IEEE14
+  Progress 181/240 | Elapsed 355.9 min | ETA 116.0 min (59 left)
+
+ RUN: CBT/SafeRL-CVG_IEEE39
+  Progress 182/240 | Elapsed 361.7 min | ETA 115.3 min (58 left)
+
+ RUN: CBT/SafeRL-CVG_IEEE57
+  Progress 183/240 | Elapsed 370.0 min | ETA 115.2 min (57 left)
+
+ RUN: CBT/SafeRL-CVG_IEEE118
+  Progress 184/240 | Elapsed 379.1 min | ETA 115.4 min (56 left)
+
+ RUN: CBT/SafeRL-CVG_IEEE300
+  Progress 185/240 | Elapsed 382.7 min | ETA 113.8 min (55 left)
+
+ RUN: CBT/PPO-Lagrangian_IEEE14
+  Progress 186/240 | Elapsed 388.8 min | ETA 112.9 min (54 left)
+
+ RUN: CBT/PPO-Lagrangian_IEEE39
+  Progress 187/240 | Elapsed 392.9 min | ETA 111.4 min (53 left)
+
+ RUN: CBT/PPO-Lagrangian_IEEE57
+  Progress 188/240 | Elapsed 400.8 min | ETA 110.9 min (52 left)
+
+ RUN: CBT/PPO-Lagrangian_IEEE118
+  Progress 189/240 | Elapsed 410.4 min | ETA 110.7 min (51 left)
+
+ RUN: CBT/PPO-Lagrangian_IEEE300
+  Progress 190/240 | Elapsed 412.3 min | ETA 108.5 min (50 left)
+
+ RUN: CBT/CPO_IEEE14
+  Progress 191/240 | Elapsed 418.0 min | ETA 107.2 min (49 left)
+
+ RUN: CBT/CPO_IEEE39
+  Progress 192/240 | Elapsed 419.6 min | ETA 104.9 min (48 left)
+
+ RUN: CBT/CPO_IEEE57
+  Progress 193/240 | Elapsed 426.9 min | ETA 104.0 min (47 left)
+
+ RUN: CBT/CPO_IEEE118
+  Progress 194/240 | Elapsed 435.6 min | ETA 103.3 min (46 left)
+
+ RUN: CBT/CPO_IEEE300
+  Progress 195/240 | Elapsed 437.5 min | ETA 101.0 min (45 left)
+
+ RUN: CBT/RCPO_IEEE14
+  Progress 196/240 | Elapsed 443.6 min | ETA 99.6 min (44 left)
+
+ RUN: CBT/RCPO_IEEE39
+  Progress 197/240 | Elapsed 449.2 min | ETA 98.0 min (43 left)
+
+ RUN: CBT/RCPO_IEEE57
+  Progress 198/240 | Elapsed 456.8 min | ETA 96.9 min (42 left)
+
+ RUN: CBT/RCPO_IEEE118
+  Progress 199/240 | Elapsed 466.1 min | ETA 96.0 min (41 left)
+
+ RUN: CBT/RCPO_IEEE300
+  Progress 200/240 | Elapsed 467.9 min | ETA 93.6 min (40 left)
+
+ RUN: CBT/TRPO-Lagrangian_IEEE14
+  Progress 201/240 | Elapsed 474.1 min | ETA 92.0 min (39 left)
+
+ RUN: CBT/TRPO-Lagrangian_IEEE39
+  Progress 202/240 | Elapsed 479.0 min | ETA 90.1 min (38 left)
+
+ RUN: CBT/TRPO-Lagrangian_IEEE57
+  Progress 203/240 | Elapsed 486.6 min | ETA 88.7 min (37 left)
+
+ RUN: CBT/TRPO-Lagrangian_IEEE118
+  Progress 204/240 | Elapsed 496.3 min | ETA 87.6 min (36 left)
+
+ RUN: CBT/TRPO-Lagrangian_IEEE300
+  Progress 205/240 | Elapsed 498.2 min | ETA 85.1 min (35 left)
+
+ RUN: CBT/FOCOPS_IEEE14
+  Progress 206/240 | Elapsed 503.9 min | ETA 83.2 min (34 left)
+
+ RUN: CBT/FOCOPS_IEEE39
+  Progress 207/240 | Elapsed 505.8 min | ETA 80.6 min (33 left)
+
+ RUN: CBT/FOCOPS_IEEE57
+  Progress 208/240 | Elapsed 513.2 min | ETA 78.9 min (32 left)
+
+ RUN: CBT/FOCOPS_IEEE118
+  Progress 209/240 | Elapsed 521.9 min | ETA 77.4 min (31 left)
+
+ RUN: CBT/FOCOPS_IEEE300
+  Progress 210/240 | Elapsed 523.7 min | ETA 74.8 min (30 left)
+
+######################################################################
+ ATTACK SCENARIO: GAN_Grid
+######################################################################
+
+ RUN: GAN_Grid/SafeRL-CVG_IEEE14
+  Progress 211/240 | Elapsed 530.5 min | ETA 72.9 min (29 left)
+
+ RUN: GAN_Grid/SafeRL-CVG_IEEE39
+  Progress 212/240 | Elapsed 536.5 min | ETA 70.9 min (28 left)
+
+ RUN: GAN_Grid/SafeRL-CVG_IEEE57
+  Progress 213/240 | Elapsed 545.9 min | ETA 69.2 min (27 left)
+
+ RUN: GAN_Grid/SafeRL-CVG_IEEE118
+  Progress 214/240 | Elapsed 553.6 min | ETA 67.3 min (26 left)
+
+ RUN: GAN_Grid/SafeRL-CVG_IEEE300
+  Progress 215/240 | Elapsed 557.3 min | ETA 64.8 min (25 left)
+
+ RUN: GAN_Grid/PPO-Lagrangian_IEEE14
+  Progress 216/240 | Elapsed 563.9 min | ETA 62.7 min (24 left)
+
+ RUN: GAN_Grid/PPO-Lagrangian_IEEE39
+  Progress 217/240 | Elapsed 569.0 min | ETA 60.3 min (23 left)
+
+ RUN: GAN_Grid/PPO-Lagrangian_IEEE57
+  Progress 218/240 | Elapsed 578.1 min | ETA 58.3 min (22 left)
+
+ RUN: GAN_Grid/PPO-Lagrangian_IEEE118
+  Progress 219/240 | Elapsed 584.1 min | ETA 56.0 min (21 left)
+
+ RUN: GAN_Grid/PPO-Lagrangian_IEEE300
+  Progress 220/240 | Elapsed 586.0 min | ETA 53.3 min (20 left)
+
+ RUN: GAN_Grid/CPO_IEEE14
+  Progress 221/240 | Elapsed 592.5 min | ETA 50.9 min (19 left)
+
+ RUN: GAN_Grid/CPO_IEEE39
+  Progress 222/240 | Elapsed 594.3 min | ETA 48.2 min (18 left)
+
+ RUN: GAN_Grid/CPO_IEEE57
+  Progress 223/240 | Elapsed 603.1 min | ETA 46.0 min (17 left)
+
+ RUN: GAN_Grid/CPO_IEEE118
+  Progress 224/240 | Elapsed 613.3 min | ETA 43.8 min (16 left)
+
+ RUN: GAN_Grid/CPO_IEEE300
+  Progress 225/240 | Elapsed 615.3 min | ETA 41.0 min (15 left)
+
+ RUN: GAN_Grid/RCPO_IEEE14
+  Progress 226/240 | Elapsed 621.9 min | ETA 38.5 min (14 left)
+
+ RUN: GAN_Grid/RCPO_IEEE39
+  Progress 227/240 | Elapsed 623.9 min | ETA 35.7 min (13 left)
+
+ RUN: GAN_Grid/RCPO_IEEE57
+  Progress 228/240 | Elapsed 632.9 min | ETA 33.3 min (12 left)
+
+ RUN: GAN_Grid/RCPO_IEEE118
+  Progress 229/240 | Elapsed 639.4 min | ETA 30.7 min (11 left)
+
+ RUN: GAN_Grid/RCPO_IEEE300
+  Progress 230/240 | Elapsed 641.4 min | ETA 27.9 min (10 left)
+
+ RUN: GAN_Grid/TRPO-Lagrangian_IEEE14
+  Progress 231/240 | Elapsed 648.0 min | ETA 25.2 min (9 left)
+
+ RUN: GAN_Grid/TRPO-Lagrangian_IEEE39
+  Progress 232/240 | Elapsed 653.2 min | ETA 22.5 min (8 left)
+
+ RUN: GAN_Grid/TRPO-Lagrangian_IEEE57
+  Progress 233/240 | Elapsed 662.4 min | ETA 19.9 min (7 left)
+
+ RUN: GAN_Grid/TRPO-Lagrangian_IEEE118
+  Progress 234/240 | Elapsed 672.9 min | ETA 17.3 min (6 left)
+
+ RUN: GAN_Grid/TRPO-Lagrangian_IEEE300
+  Progress 235/240 | Elapsed 675.0 min | ETA 14.4 min (5 left)
+
+ RUN: GAN_Grid/FOCOPS_IEEE14
+  Progress 236/240 | Elapsed 681.2 min | ETA 11.5 min (4 left)
+
+ RUN: GAN_Grid/FOCOPS_IEEE39
+  Progress 237/240 | Elapsed 683.5 min | ETA 8.7 min (3 left)
+
+ RUN: GAN_Grid/FOCOPS_IEEE57
+  Progress 238/240 | Elapsed 692.4 min | ETA 5.8 min (2 left)
+
+ RUN: GAN_Grid/FOCOPS_IEEE118
+  Progress 239/240 | Elapsed 702.2 min | ETA 2.9 min (1 left)
+
+ RUN: GAN_Grid/FOCOPS_IEEE300
+  Progress 240/240 | Elapsed 704.3 min | ETA 0.0 min (0 left)
